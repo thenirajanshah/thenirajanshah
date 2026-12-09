@@ -10,7 +10,7 @@ I'm a Computer Science graduate currently building my skills in DevOps, Cloud Co
 - 🔧 Learning Git, GitHub, Docker and CI/CD
 - ☁️ Exploring AWS and Cloud Computing
 - 🎯 Goal: Become a skilled DevOps Engineer
-- 📫 Connect with me on LinkedIn: [LinkedIn](https://linkedin.com/in/nirajan-shah-228b7a2b2b7a2b9)
+- 📫 Connect with me on LinkedIn: [LinkedIn](https://www.linkedin.com/in/thenirajanshah/)
 
 ---
 
@@ -43,4 +43,4 @@ Coming soon! I'm currently building hands-on DevOps projects.
 
 ### 🤝 Connect With Me
 
-[LinkedIn](https://linkedin.com/in/nirajan-shah-228b7a2b2b7a2b9) | [GitHub](https://github.com/thenirajanshah)
+[LinkedIn](https://www.linkedin.com/in/thenirajanshah/) | [GitHub](https://github.com/thenirajanshah)
